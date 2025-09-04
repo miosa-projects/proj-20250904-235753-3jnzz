@@ -1,0 +1,1 @@
+Architecture design for: Build a Node.js REST API with Express that has user authentication, password hashing with bcrypt, JWT tokens, input validation, and MongoDB connection. Include missing dependencies, syntax errors, and incomplete configurations to test error fixing.
